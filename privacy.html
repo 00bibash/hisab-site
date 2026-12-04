@@ -16,7 +16,7 @@
   <main>
     <a class="brand" href="./">hisab</a>
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated 22 November 2026</p>
+    <p class="updated">Last updated 4 December 2026</p>
 
     <div class="summary">
       <ul>
@@ -50,6 +50,7 @@
       <li><strong>Bills:</strong> name, amount, how often, and when they’re due.</li>
       <li><strong>Budget:</strong> your pay after tax, how often you’re paid, your pay day and your savings goal.</li>
       <li><strong>Groups:</strong> group names, members’ names and profile photos, shared expenses, who paid, each person’s share, payments between members, and any receipt photos you attach to a group expense.</li>
+      <li><strong>Notifications:</strong> if you allow them, an ID for your phone, so we can send it group notifications. It’s removed when you sign out or delete your account.</li>
     </ul>
     <p>We use this only to run hisab for you: to show your budget, back up your data and keep groups in sync.</p>
 
@@ -60,6 +61,9 @@
       <li>The home-screen widget shows how much you have left until pay day. Anyone who can see your phone screen can see it, so only add it if you’re happy with that.</li>
     </ul>
 
+    <h2>Group notifications</h2>
+    <p>When someone in your group adds an expense, or a payment needs confirming, is confirmed or is declined, the people involved get a notification. It can show the group’s name, a member’s name, what the expense was for and the amount. To reach your phone, it passes through Expo and Google. You can turn notifications off in your phone’s settings.</p>
+
     <h2>Things hisab does on your phone only</h2>
     <ul>
       <li><strong>Receipt scanning:</strong> the camera is only used when you tap to scan a receipt. The text is read on your phone. For your own spending the photo is never uploaded or saved; for a group expense it is uploaded only if you choose to attach it.</li>
@@ -69,7 +73,9 @@
     <h2>Services we use</h2>
     <ul>
       <li><strong>Supabase</strong> stores your backed-up data and handles sign-in. Data is sent over an encrypted connection.</li>
-      <li><strong>Google</strong> provides sign-in, and Google Play delivers the app.</li>
+      <li><strong>Google</strong> provides sign-in and delivers notifications on Android, for which it gives each copy of the app an ID. Google Play delivers the app.</li>
+      <li><strong>Expo</strong> passes our group notifications on to Google.</li>
+      <li><strong>ExchangeRate-API</strong> provides currency exchange rates. Nothing you enter in hisab is sent to it.</li>
     </ul>
     <p>They process data on our behalf to run hisab, under their own privacy and security terms. We don’t share your data with anyone else, and we never sell it.</p>
 
