@@ -16,7 +16,7 @@
   <main>
     <a class="brand" href="./">hisab</a>
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated 4 December 2026</p>
+    <p class="updated">Last updated 20 December 2026</p>
 
     <div class="summary">
       <ul>
@@ -24,6 +24,7 @@
         <li>If you sign in, your hisab data is backed up so you don’t lose it, and only you can see it.</li>
         <li>No ads, no tracking, no selling your data. hisab never connects to your bank.</li>
         <li>Receipts are read on your phone. A receipt photo is only uploaded if you attach it to a group expense, and then only that group can see it.</li>
+        <li>If you send feedback from the app, we get your message, the screen you sent it from, the app version and your phone model.</li>
         <li>You can delete your account and data at any time.</li>
       </ul>
     </div>
@@ -64,6 +65,16 @@
     <h2>Group notifications</h2>
     <p>When someone in your group adds an expense, or a payment needs confirming, is confirmed or is declined, the people involved get a notification. It can show the group’s name, a member’s name, what the expense was for and the amount. To reach your phone, it passes through Expo and Google. You can turn notifications off in your phone’s settings.</p>
 
+    <h2>Feedback you send</h2>
+    <p>You can send us feedback from the app, signed in or not. Only what you choose to send reaches us. With each message we store:</p>
+    <ul>
+      <li>what you wrote, and whether you marked it as something wrong, an idea or other</li>
+      <li>the screen you sent it from, for example Spending</li>
+      <li>the app version and your phone’s make, model and Android version</li>
+      <li>if you’re signed in, your account, so we know who to follow up with</li>
+    </ul>
+    <p>We use feedback only to fix problems and improve hisab. It’s stored with Supabase and only we can read it: nobody else, including other hisab users. Feedback sent while signed in is deleted when you delete your account. Feedback sent while signed out isn’t linked to anyone; email us if you’d like it deleted.</p>
+
     <h2>Things hisab does on your phone only</h2>
     <ul>
       <li><strong>Receipt scanning:</strong> the camera is only used when you tap to scan a receipt. The text is read on your phone. For your own spending the photo is never uploaded or saved; for a group expense it is uploaded only if you choose to attach it.</li>
@@ -72,7 +83,7 @@
 
     <h2>Services we use</h2>
     <ul>
-      <li><strong>Supabase</strong> stores your backed-up data and handles sign-in. Data is sent over an encrypted connection.</li>
+      <li><strong>Supabase</strong> stores your backed-up data and any feedback you send, and handles sign-in. Data is sent over an encrypted connection.</li>
       <li><strong>Google</strong> provides sign-in and delivers notifications on Android, for which it gives each copy of the app an ID. Google Play delivers the app.</li>
       <li><strong>Expo</strong> passes our group notifications on to Google.</li>
       <li><strong>ExchangeRate-API</strong> provides currency exchange rates. Nothing you enter in hisab is sent to it.</li>
